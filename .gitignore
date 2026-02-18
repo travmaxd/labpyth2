@@ -1,0 +1,12 @@
+".vs/" 
+.vs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.pkl
+*.docx
+*.xlsx
+.git
+.vscode
